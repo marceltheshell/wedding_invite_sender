@@ -1,0 +1,23 @@
+{
+  "name": "survey-blast",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Send a SurveyMonkey link to a CSV of emails and phone numbers over free channels (SMTP email + carrier email-to-SMS gateways).",
+  "bin": {
+    "survey-blast": "send.js"
+  },
+  "scripts": {
+    "start": "node send.js",
+    "dry-run": "node send.js --dry-run"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "nodemailer": "^6.9.14",
+    "twilio": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

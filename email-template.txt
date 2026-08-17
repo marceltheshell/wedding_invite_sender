@@ -1,0 +1,9 @@
+Hi {{name}},
+
+Thanks for being a Flex customer! We're always trying to improve, and your
+feedback would mean a lot. Could you spare 2 minutes for a short survey?
+
+{{url}}
+
+Thank you,
+The Flex Team
