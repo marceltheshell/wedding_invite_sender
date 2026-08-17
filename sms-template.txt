@@ -1,1 +1,1 @@
-Flex: got 2 min? We'd love your feedback on a short survey: {{url}} Reply STOP to opt out.
+Teja & Marcel want to invite you to their wedding reception in the French countryside! {{url}}

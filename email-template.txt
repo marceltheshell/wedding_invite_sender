@@ -1,9 +1,7 @@
 Hi {{name}},
 
-Thanks for being a Flex customer! We're always trying to improve, and your
-feedback would mean a lot. Could you spare 2 minutes for a short survey?
+Teja & Marcel want to invite you to their wedding reception in the French countryside! Please respond using the link below. (If you already answered using text message, you don't need to answer twice :D)
 
 {{url}}
 
-Thank you,
-The Flex Team
+Cheers!
